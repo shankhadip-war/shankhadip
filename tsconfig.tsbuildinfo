@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/finaleoverlay.tsx","./src/components/memorygallerydrawer.tsx","./src/components/memoryviewer.tsx","./src/components/universehud.tsx","./src/data/memories.ts","./src/engine/memoryuniverseengine.ts","./src/engine/earthtextures.ts","./src/types/memory.ts","./src/utils/audio.ts","./src/utils/haptics.ts"],"version":"5.9.3"}
